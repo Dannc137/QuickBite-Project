@@ -1,0 +1,52 @@
+
+.floatingCartBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 28px;
+  z-index: 1000; 
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: none;
+  background-color: black; 
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+
+.floatingCartBtn:hover {
+  background-color: white;
+  color: black; 
+  transform: scale(1.02); 
+}
+
+
+.floatingCartBtn:active {
+  transform: scale(0.95); 
+}
+
+.cartIcon {
+    font-size: 1.9rem;
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -3px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: red;
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+}

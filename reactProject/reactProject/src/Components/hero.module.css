@@ -1,0 +1,93 @@
+/* *{
+    border: 1px solid red;
+} */
+
+.hero {
+    width: 100%;
+    height: 600px;
+    background: linear-gradient(rgba(0, 0, 0, 0.4)),
+                url('../assets/ff\ restaurant.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    top: 0;
+}
+
+.heroContent {
+    width: 800px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 0 30px;
+}
+
+.heroTitle {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin: 0;
+}
+
+.heroDescription {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    padding: 0 10px;
+    opacity: 0.9;
+}
+
+.heroButtons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btnPrimary{
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;  
+}
+
+.btnSecondary{
+    background-color: white;
+    cursor: pointer;
+    padding: 10px 20px;
+    color: black;
+}
+
+.btnPrimary:hover{
+    background-color: hsl(0, 100%, 40%);
+}
+
+.btnSecondary:hover{
+    background-color: hsl(0, 0%, 90%);
+}
+
+.btnPrimary, .btnSecondary {
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .heroTitle{
+        font-size: 3rem;
+        font-weight: bold;
+    }
+
+    .heroDescription{
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .heroButtons{
+        flex-direction: column;
+    }
+}

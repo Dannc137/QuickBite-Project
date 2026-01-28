@@ -1,0 +1,10 @@
+.spacer {
+  height: 71px; 
+  width: 100%;
+  background-color: hsl(0, 0%, 20%);
+  /* background-color: blue; */
+  /* backdrop-filter: blur(10px); */
+}
+
+
+

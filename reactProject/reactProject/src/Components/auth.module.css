@@ -1,0 +1,108 @@
+*{
+    /* border: 1px solid red; */
+}
+
+.authPage {
+  min-height: 74vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+    background-color: hsl(0, 0%, 98%);
+
+}
+
+.authCard {
+    display: flex;
+    flex-direction: column;
+  background: white;
+  padding: 2.5rem;
+  width: 100%;
+  height: 100%;
+  max-width: 450px;
+  gap: 20px;
+  border-radius: 10px;
+  color: black;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 0 10px 40px rgba(0,0,0,.5); */
+}
+
+.authCard h2 {
+        font-size: 1.6rem;
+    font-weight: 500;
+}
+
+.authCard p {
+  opacity: .7;
+}
+
+.passwordContainer {
+    border: solid 1px  rgba(100, 116, 139, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 15px;
+  border-radius: 10px;
+}
+
+.passwordContainer .eyeIcon {
+    cursor: pointer;
+}
+
+.passwordContainer input {
+    border: none;
+    outline: none
+}
+
+.input{
+    border: solid 1px  rgba(100, 116, 139, 0.5);
+}
+
+.input:focus {
+       border: solid 1px  rgba(100, 116, 139, 0.5);
+}
+
+.authCard input {
+    padding: 10px 15px;
+     outline: none; 
+    border-radius: 10px;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+.authCard input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 30px white inset ;
+  box-shadow: 0 0 0 30px white inset ;
+}
+
+.CardBtn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+    background-color: hsl(357, 100%, 45%);
+  color: white;
+  font-weight: 500;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.CardBtn:hover{
+    background-color: hsl(0, 80%, 40%);
+}
+
+.switch {
+  text-align: center;
+  font-size: 14px;
+}
+
+.switch a {
+  color: hsl(357, 100%, 45%);
+}
+
+.error {
+    color: red;
+    text-align: center;
+    font-size: 14px;
+}

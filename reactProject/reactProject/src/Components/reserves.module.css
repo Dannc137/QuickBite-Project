@@ -1,0 +1,310 @@
+
+.reservesPage {
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+}
+
+
+.empty {
+  height: 66vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 200px 20px;
+}
+
+.emptyCon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  max-width: 500px;
+}
+
+.calIcon {
+  font-size: 5rem;
+  color: #999;
+}
+
+.emptyCon h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.emptyCon p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.bookBtn {
+  padding: 12px 40px;
+  background-color: hsl(0, 100%, 45%);
+  border: none;
+  font-size: 1rem;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 600;
+  transition: all 0.2s;
+  text-decoration: none;
+}
+
+.bookBtn:hover {
+  background-color: hsl(0, 100%, 40%);
+}
+
+
+.contentCon {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px ;
+  background-color: hsl(0, 0%, 98%);
+  gap: 30px;
+}
+
+.header {
+  text-align: center;
+  /* margin-bottom: 40px; */
+}
+
+.header h1 {
+  font-size: 2.6rem;
+  font-weight: 500;
+}
+
+.header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filterBtn {
+  padding: 10px 20px;
+  border: none;
+  background: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  color: #666;
+}
+
+.filterBtn:hover {
+  background: #f3f4f6;
+}
+
+.filterBtn.active {
+  background-color: hsl(357, 100%, 45%);
+  color: white;
+}
+
+.reservationsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 25px;
+}
+
+.filterEmpty{
+  height: 30vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 500;
+  flex-direction: column;
+  background: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+}
+
+.filterEmpty p{
+  color: black;
+  font-size: 1.2rem;
+}
+
+.emptyIcon{
+  font-size: 5rem;
+  color: #999;
+  margin-bottom: 15px;
+}
+
+.reservationCard {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  /* height: fit-content; */
+}
+
+.cardContent{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reservationCard:hover {
+  transform: translateY(-5px);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  /* margin-bottom: 20px; */
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f3f4f6;
+}
+
+.cardHeader h3 {
+  color: #1a1a1a;
+  margin-bottom: 5px;
+}
+
+.bookedDate {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.status.confirmed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status.cancelled {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+
+
+.customerInfo h4 {
+  color: #1a1a1a;
+  margin-bottom: 5px;
+}
+
+.customerInfo p {
+  color: #6b7280;
+  font-size: 0.95rem;
+  /* margin: 3px 0; */
+}
+
+.bookingDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* margin-bottom: 20px; */
+}
+
+.detailItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #374151;
+}
+
+.detailItem svg {
+  color: #10b981;
+}
+
+.requests {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 8px;
+  /* margin-bottom: 20px; */
+}
+
+.requests p {
+  margin: 5px 0;
+  color: #4b5563;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.cancelBtn {
+  flex: 1;
+  padding: 10px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.cancelBtn:hover {
+  background: #fecaca;
+}
+
+.copyBtn {
+  flex: 1;
+  padding: 10px;
+  background: #f3f4f6;
+  color: #374151;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.copyBtn:hover {
+  background: #e5e7eb;
+}
+
+
+@media (max-width: 768px) {
+  
+  .contentCon{
+    padding: 60px 20px;
+  }
+  
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .reservationsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .actions {
+    flex-direction: column;
+  }
+}

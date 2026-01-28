@@ -1,0 +1,309 @@
+*{
+    /* border: 1px solid red; */
+}
+
+:root{
+    --red-default:  hsl(357, 100%, 45%);
+}
+
+.page {
+  width: 100%;
+  height: 100% ;
+  background: hsl(0, 0%, 98%);
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    padding: 60px 20px;
+    gap: 30px;
+    background-color: hsl(0, 0%, 98%);
+}
+
+.header{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.header h1{
+    font-size: 2.6rem;
+    font-weight: 500;
+}
+
+.header p{
+    color: hsl(0, 0%, 30%);
+    font-size: 1.2rem;
+}
+
+.Cardshi{
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+/* PROFILE CARD */
+.profileCard {
+  background: hsl(0, 0%, 100%);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+/* BANNER */
+.banner {
+  height: 128px;
+  background: linear-gradient(90deg, #dc2626, #b91c1c);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.avatar svg {
+  font-size: 36px;
+  color: var(--red-default);
+}
+
+.banner h2 {
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.banner p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+/* PROFILE INFO */
+.profileInfo {
+  padding: 24px;
+}
+
+.infoHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.infoHeader h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+
+.editBtn {
+  background: none;
+  border: none;
+  color: var(--red-default);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.actionBtns {
+  display: flex;
+  gap: 12px;
+}
+
+.saveBtn {
+  background: var(--red-default);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancelBtn {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* FIELDS GRID */
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+
+
+/* FIELD */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 0.9rem;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  font-size: 15px;
+}
+
+.input:disabled {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+
+
+
+.changePassword{
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.changePassword h3{
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.passwordContainer {
+  border: solid 1px  rgba(100, 116, 139, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 15px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+
+.fieldDisabled{
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.passwordContainer .eyeIcon {
+    cursor: pointer;
+}
+
+.passwordInput {
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.passwordInput:focus {
+       border: none;
+       outline: none;
+}
+
+ input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 30px white inset ;
+  box-shadow: 0 0 0 30px white inset ;
+}
+
+
+/* STATS */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.statCard {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.statCard h4 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.statCard span {
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--red-default);
+}
+
+/* LOGOUT */
+.logoutCard {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.logoutCard h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111827;
+}
+
+.logoutBtn {
+  margin-top: 12px;
+      padding: 12px 16px;
+    border: none;
+    background-color: hsl(357, 100%, 45%);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border-radius: 10px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logoutBtn svg{
+  font-size: 0.9rem;
+}
+
+
+@media (max-width: 640px) {
+  .fields {
+    grid-template-columns: 1fr;
+  }
+
+  .stats{
+    grid-template-columns: 1fr;
+  }
+}

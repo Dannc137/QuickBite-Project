@@ -1,0 +1,300 @@
+
+.panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999; 
+}
+
+/* Main panel container */
+.panelCon {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  max-width: 520px;
+  height: 100%;
+  background-color: white;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  height: fit-content;
+  /* padding: 20px; */
+  border-bottom: 1px solid #eee;
+}
+
+.header p {
+    display: flex;
+    align-items: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  height: 100%;
+  padding: 20px 0;
+  border-bottom: 3px solid black;
+}
+
+.closeBtn {
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    background: none;
+}
+
+
+
+.itemsContainer {
+  flex: 1;
+  overflow-y: auto;
+  padding: 30px;
+}
+
+.emptyCart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+}
+
+.emptyIcon {
+    display: flex;
+    align-items: center;
+  font-size: 8rem;
+  color: hsl(0, 0%, 10%);
+  /* opacity: 0.2; */
+  /* margin-bottom: 20px; */
+}
+
+.emptyCart h3 {
+  /* margin: 0 0 10px 0; */
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: black;
+}
+
+.emptyCart p {
+  margin: 0 0 10px 0;
+  color: black;
+  /* max-width: 250px; */
+}
+
+.continueShoppingBtn {
+  background-color: hsl(3, 100%, 45%);
+  color: white;
+  width: 100%;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.continueShoppingBtn:hover {
+  background-color: #e0352b;
+}
+
+
+.cartItem {
+  display: flex;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cartItem:last-child {
+  border-bottom: none;
+}
+
+.itemImage {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.itemDetails {
+  flex: 1;
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.itemName {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  line-height: 1.3;
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  color: hsl(3, 100%, 45%);
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 5px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.deleteBtn:hover {
+  color: hsl(3, 100%, 40%);
+}
+
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.qtyBtn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.qtyBtn:hover:not(:disabled) {
+  background-color: #f5f5f5;
+  border-color: #ccc;
+}
+
+.qtyBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.quantity {
+  min-width: 30px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+
+.priceInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.priceEach {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.itemTotal {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #333;
+}
+
+
+.footer {
+  border-top: 1px solid #eee;
+}
+
+.footerContent{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 30px;
+}
+
+.totalRow {
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+}
+
+.subTotal{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.taxes {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.checkoutBtn {
+    width: 100%;
+    background-color: hsl(3, 100%, 45%);
+    color: white;
+    border: none;
+    padding: 10px 0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.arrowIcon{
+    display: flex;
+    align-items: center;
+}
+
+.checkoutBtn:hover {
+  background-color: hsl(3, 100%, 40%);
+}
+
+
+
+
+@media (max-width: 480px) {
+  .panel {
+    max-width: 100%;
+  }
+  
+  .itemImage {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .emptyIcon {
+    font-size: 3rem;
+  }
+}

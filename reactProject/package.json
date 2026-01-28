@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "termii-nodejs": "^1.1.4"
+  }
+}

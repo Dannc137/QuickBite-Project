@@ -1,0 +1,181 @@
+*{
+    /* border: 1px solid red; */
+}
+
+.menu{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.content{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 60px 20px;
+    gap: 40px;
+}
+
+.header{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.headerContent{
+    max-width: 700px;
+    text-align: center;
+}
+
+.title h1{
+    font-size: 2.6rem;
+    font-weight: 500;
+}
+
+.title p{
+    color: hsl(0, 0%, 30%);
+    font-size: 1.2rem;
+}
+
+.categoryFilter{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 5px 0;
+    gap: 15px;
+}
+
+.categoryBtn{
+    padding: 10px 25px;
+    border: none;
+    background-color: hsl(220, 13%, 91%);
+    border-radius: 25px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: black;
+}
+
+.categoryBtn:hover{
+    background-color: hsl(0, 0%, 80%);
+}
+
+.categoryBtn.active{
+    background-color: rgb(231, 0, 11);
+    color: white;
+}
+
+.gridBox{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+
+}
+
+.foodGrid{
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.foodCard{
+    width: 100%;
+    height: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease-in-out;
+}
+
+.foodCard:hover{
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.cardImg, .cardDescription{
+    height: 50%;
+}
+
+.cardImg{
+    width: 100%;
+    overflow: hidden;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    transition: all 0.3s ease-in-out;
+}
+.cardImg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cardDescription{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cardHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cardHeader h4{
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.price{
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: red;
+}
+
+.cardDescription p{
+    font-size: 0.9rem;
+    color: hsl(0, 0%, 30%);
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.cartAdd{
+    padding: 10px 15px;
+    background-color: hsl(357, 100%, 45%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cartAdd:hover{
+    background-color: hsl(357, 100%, 40%);
+}
+
+.cardIcon{
+    font-size: 1rem;
+    vertical-align: middle;
+}
+
+@media (max-width: 1024px) {
+    .foodGrid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .foodGrid{
+        grid-template-columns: 1fr;
+    }
+}
