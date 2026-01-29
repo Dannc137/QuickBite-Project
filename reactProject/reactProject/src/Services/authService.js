@@ -1,5 +1,6 @@
 // services/authService.js
 
+
 const USERS_KEY = 'quickbite_users';
 const CURRENT_USER_KEY = 'quickbite_currentUser';
 
@@ -9,14 +10,33 @@ export const getUsers = () =>
 export const saveUsers = (users) =>
   localStorage.setItem(USERS_KEY, JSON.stringify(users));
 
+
+
 export const signupUser = ({ name, email, password }) => {
   const users = getUsers();
 
-  const exists = users.some(u => u.email === email);
-  if (exists) {
-    throw new Error('User already exists');
+  const existingUser = users.find(u => u.email === email);
+
+  if (existingUser) {
+    try {
+      const loggedInUser = loginUser({ email, password });
+
+      if (loggedInUser.name !== name) {
+        throw new Error(
+          'User already exists. Please login with the correct name and password.'
+        );
+      }
+
+      return loggedInUser;
+    } catch (err) {
+      // Password was wrong
+      throw new Error(
+        'User already exists. Please login with your correct credentials.'
+      );
+    }
   }
 
+  // Email doesn't exist → create new user
   const newUser = {
     id: crypto.randomUUID(),
     name,
@@ -28,6 +48,7 @@ export const signupUser = ({ name, email, password }) => {
   users.push(newUser);
   saveUsers(users);
 
+  // Auto-login new user
   localStorage.setItem(
     CURRENT_USER_KEY,
     JSON.stringify({ id: newUser.id, name, email })
@@ -35,6 +56,8 @@ export const signupUser = ({ name, email, password }) => {
 
   return newUser;
 };
+
+
 
 export const updateUserPassword = (userId, currentPassword, newPassword) => {
   const users = getUsers();
@@ -97,21 +120,25 @@ export const updateUserInStorage = (updatedUser) => {
 export const loginUser = ({ email, password }) => {
   const users = getUsers();
 
-  const existingUser = users.find(
-    u => u.email === email && u.password === password
-  );
+  const userByEmail = users.find(u => u.email === email);
 
-  if (!existingUser) {
-    throw new Error('Invalid email or password');
+  if (!userByEmail) {
+    throw new Error("User doesn't exist");
+  }
+
+  // Email exists, check password
+  if (userByEmail.password !== password) {
+    throw new Error("Invalid email or password");
   }
 
   localStorage.setItem(
     CURRENT_USER_KEY,
-    JSON.stringify({ id: existingUser.id, name: existingUser.name, email })
+    JSON.stringify({ id: userByEmail.id, name: userByEmail.name, email })
   );
 
-  return existingUser;
+  return userByEmail;
 };
+
 
 export const logoutUser = () => {
   localStorage.removeItem(CURRENT_USER_KEY);

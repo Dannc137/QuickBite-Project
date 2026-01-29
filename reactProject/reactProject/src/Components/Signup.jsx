@@ -27,6 +27,11 @@ export default function Signup() {
   const handleSubmit = (e) => {
     e.preventDefault();
 
+    if (!form.name || !form.email || !form.password || !form.confirm) {
+    setError("All fields are required");
+    return;
+    }
+
     if (form.password !== form.confirm) {
     setError("Passwords do not match");
     return;

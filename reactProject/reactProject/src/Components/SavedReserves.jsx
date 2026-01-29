@@ -83,7 +83,7 @@ export default function SavedReserves() {
                   className={`${styles.filterBtn} ${activeFilter === 'all' ? styles.active : ''}`}
                   onClick={() => setActiveFilter('all')}
                 >
-                  All ({userReservations.length})
+                  All
                 </button>
                 <button
                   className={`${styles.filterBtn} ${activeFilter === 'confirmed' ? styles.active : ''}`}

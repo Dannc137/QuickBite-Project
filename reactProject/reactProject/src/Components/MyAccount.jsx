@@ -145,7 +145,7 @@ const handleSave = () => {
                             className={styles.saveBtn}
                             onClick={handleSave}
                         >
-                            <FaSave /> Save
+                             Save
                         </button>
                         <button
                             className={styles.cancelBtn}

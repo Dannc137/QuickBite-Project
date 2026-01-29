@@ -515,10 +515,16 @@
   }
 }
 
-@media (max-width: 450px){
+@media (max-width: 500px){
   .formBtns{
     flex-direction: column-reverse;
     gap: 10px;
+  }
+
+ 
+
+  .itemTotal, .quantity, .grandTotal{
+    font-size: 0.8rem;
   }
 
   .backMenu{

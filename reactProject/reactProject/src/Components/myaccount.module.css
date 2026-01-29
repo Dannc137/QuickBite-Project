@@ -201,8 +201,10 @@
 }
 
 .passwordContainer {
-  border: solid 1px  rgba(100, 116, 139, 0.5);
+  border: 1px solid #d1d5db;
   display: flex;
+     background: #f9fafb;
+
   align-items: center;
   justify-content: space-between;
   padding-right: 15px;
@@ -211,7 +213,7 @@
 }
 
 
-.fieldDisabled{
+.passwordContainer.fieldDisabled{
   background: #f3f4f6;
   color: #6b7280;
 }
@@ -225,6 +227,9 @@
     outline: none;
     border-radius: 10px;
     width: 100%;
+     background: transparent;
+    font-size: 15px;
+
 }
 
 .passwordInput:focus {
